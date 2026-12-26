@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hey, I'm Dylan DeGuzman 👋
 
-<!--
-**dylandeguz57/dylandeguz57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Analytics @ UC Riverside | Class of 2030**
 
-Here are some ideas to get you started:
+Originally from San Jose, California, I'm interested in exploring the intersection of artificial intelligence, business strategy, and consumer technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm particularly curious about how emerging technologies can transform traditional industries and help organizations make smarter decisions.
+
+---
+
+### 🔍 Currently Exploring
+
+- Artificial Intelligence & Business Automation
+- Management Consulting & Corporate Strategy
+- Product Research & Consumer Insights
+- Sports Analytics & Football Economics
+- Entrepreneurship & Emerging Technologies
+
+### 🎓 Campus Involvement
+
+- Phi Chi Theta — Zeta Omicron Chapter
+- Undergraduate Business Association
+- University of California, Riverside
+
+### 🛠️ Learning & Building With
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### ⚽ Beyond Business
+
+Having played competitive soccer for over a decade, I'm fascinated by the role data analytics plays in player recruitment, performance evaluation, and transfer market decisions.
+
+I'm also a Manchester United supporter, Golden State Warriors fan, and recreational golfer.
+
+### 🤝 Let's Connect
+
+Always open to conversations about AI, entrepreneurship, consulting, sports, or a round of golf.
